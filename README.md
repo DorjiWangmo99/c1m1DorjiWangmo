@@ -17,3 +17,4 @@ gcc stats.c -o stats
 
 ## How to Run
 ./stats
+Update: Second commit
